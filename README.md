@@ -185,4 +185,7 @@ It stands on [x11rb](https://crates.io/crates/x11rb), [vte](https://crates.io/cr
 
 ## License
 
-None has been chosen yet. Until then, the usual copyright applies: you may read it, but there is no permission to use or change it.
+[GNU General Public License, version 3](LICENSE). You may use, change and share it. If you pass on a changed version, it has to
+stay under the same license, with its source.
+
+Copyright (C) 2026 meowinknight. It comes without any warranty.
