@@ -1,0 +1,19 @@
+[package]
+name = "muterm"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ab_glyph = "0.2.33"
+libc = "0.2.192"
+unicode-width = "0.2.3"
+vte = "0.15.0"
+x11rb = { version = "0.14.0", features = ["render"] }
+xkeysym = "0.2.1"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true

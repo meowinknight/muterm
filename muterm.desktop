@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=μterm
+GenericName=Terminal
+Comment=Small, fast terminal with tabs
+Exec=muterm
+Icon=muterm
+Terminal=false
+Categories=System;TerminalEmulator;
+Keywords=muterm;terminal;shell;console;command line;
+StartupWMClass=Muterm
+StartupNotify=false
